@@ -1,0 +1,276 @@
+/* ==========================================================================
+   INTERACTIVE SVG BLUEPRINT & LASER TRACE SYSTEM (OPTIMIZED PERFORMANCE)
+   Clean, hardware-friendly technical accents with zero GPU thrashing.
+   ========================================================================== */
+
+/* --- Chapter Header Laser Trace --- */
+.chapter {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  position: relative;
+  letter-spacing: 1.4px;
+}
+
+.chapter-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.chapter-num {
+  font: 600 11px/1 Space, sans-serif;
+  color: var(--accent);
+  letter-spacing: 1px;
+}
+
+.chapter-line.chapter-trace {
+  display: inline-flex !important;
+  align-items: center !important;
+  width: 50px !important;
+  height: 10px !important;
+  background: transparent !important;
+  position: relative;
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.chapter-trace-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ch-trace-base {
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  stroke-linecap: round;
+  opacity: 0.8;
+}
+
+.ch-trace-beam {
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  opacity: 0.6;
+  stroke-dasharray: 52;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 0.14s linear, opacity 0.2s ease;
+}
+
+.ch-trace-node {
+  fill: var(--accent);
+  opacity: 0.9;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-scroll-scene] .ch-trace-beam {
+  stroke-dashoffset: calc((1 - var(--scene-spread, 1)) * 42);
+  opacity: calc(0.35 + var(--scene-spread, 1) * 0.65);
+}
+
+[data-scroll-scene] .ch-trace-node {
+  transform: scale(calc(0.75 + var(--scene-spread, 1) * 0.45));
+}
+
+.chapter-sys-tag {
+  font: 500 7px/1.2 Space, monospace;
+  letter-spacing: 1px;
+  color: var(--quiet);
+  padding: 2px 5px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+  opacity: 0.7;
+  user-select: none;
+}
+
+/* --- Blueprint Architectural Divider --- */
+.blueprint-divider {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 32px auto 44px;
+  padding: 18px 24px 28px;
+  pointer-events: none;
+  user-select: none;
+  box-sizing: border-box;
+  contain: paint layout;
+}
+
+.blueprint-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: 500 8px/1.4 Space, monospace;
+  letter-spacing: 1.2px;
+  color: var(--quiet);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.blueprint-node-tag {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.blueprint-node-tag .bp-num {
+  font-weight: 700;
+  color: var(--accent);
+  padding: 1px 4px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border-radius: 3px;
+}
+
+.blueprint-node-tag .bp-name {
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.blueprint-target .bp-name {
+  color: var(--ink);
+}
+
+.blueprint-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 7px;
+  opacity: 0.75;
+}
+
+.bp-pulse-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.8;
+  transition: transform 0.16s linear, opacity 0.16s linear;
+}
+
+.blueprint-line-wrap {
+  position: relative;
+  width: 100%;
+  height: 32px;
+}
+
+.blueprint-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.bp-track {
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  stroke-dasharray: 6 3;
+  opacity: 0.7;
+}
+
+.bp-beam {
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  opacity: 0.35;
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 0.12s linear, opacity 0.16s linear;
+}
+
+.bp-tick {
+  stroke: var(--line-strong);
+  stroke-width: 1.2;
+}
+
+.bp-subtick {
+  stroke: var(--line);
+  stroke-width: 0.8;
+  opacity: 0.6;
+}
+
+.bp-center-marker {
+  stroke: var(--accent);
+  stroke-width: 1.6;
+}
+
+.bp-reticle {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 1.2;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bp-cross {
+  stroke: var(--accent);
+  stroke-width: 1;
+  opacity: 0.7;
+}
+
+[data-scroll-scene=divider] .bp-beam {
+  stroke-dashoffset: calc((1 - var(--scene-progress, 0.5)) * 760);
+  opacity: calc(0.18 + var(--scene-spread, 0.5) * 0.78);
+}
+
+[data-scroll-scene=divider] .bp-reticle {
+  transform: rotate(calc((1 - var(--scene-spread, 1)) * 90deg)) scale(calc(0.84 + var(--scene-spread, 1) * 0.24));
+}
+
+[data-scroll-scene=divider] .bp-pulse-dot {
+  transform: scale(calc(0.8 + var(--scene-spread, 0.5) * 0.55));
+  opacity: calc(0.45 + var(--scene-spread, 0.5) * 0.55);
+}
+
+[data-scroll-scene=divider] .blueprint-origin {
+  transform: translate3d(calc(var(--scene-drift, 0px) * -0.35), 0, 0);
+}
+
+[data-scroll-scene=divider] .blueprint-target {
+  transform: translate3d(calc(var(--scene-drift, 0px) * 0.35), 0, 0);
+}
+
+.blueprint-reticles {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0 12px;
+  pointer-events: none;
+}
+
+.bp-corner {
+  font: 400 12px monospace;
+  color: var(--line-strong);
+  opacity: 0.8;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .blueprint-divider {
+    margin: 28px auto 42px;
+    padding: 14px 14px 26px;
+  }
+  .blueprint-status {
+    display: none;
+  }
+  .blueprint-meta {
+    font-size: 7px;
+  }
+  .blueprint-node-tag .bp-name {
+    max-width: 110px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .chapter-line.chapter-trace {
+    width: 32px !important;
+  }
+  .chapter-sys-tag {
+    display: none;
+  }
+}

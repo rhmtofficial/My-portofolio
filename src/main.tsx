@@ -1,0 +1,14 @@
+import React from 'react';
+import { createRoot, hydrateRoot } from 'react-dom/client';
+import RootRouter from './RootRouter';
+import './glass.css';
+import './scroll-scenes.css';
+import './blueprint-trace.css';
+import './atmospheric-aura.css';
+import './quantum-svg.css';
+import './agentic-engine.css';
+import './archive-ring.css';
+import './text-grid-reveal.css';
+const root = document.getElementById('root')!;
+const app = <React.StrictMode><RootRouter/></React.StrictMode>;
+if (root.children.length > 0) hydrateRoot(root, app); else createRoot(root).render(app);

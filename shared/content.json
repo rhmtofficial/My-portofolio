@@ -1,0 +1,1203 @@
+{
+  "COMMUNITIES": [
+    {
+      "name": "RHMT OFC",
+      "title": "KOMUNITAS UTAMA",
+      "tagline": "Wadah sentral resmi diskusi seputar pemrograman, rekayasa produk, serta eksplorasi karya bersama teman-teman jejaring.",
+      "image": "/images/hirasawa-community.webp",
+      "url": "https://chat.whatsapp.com/GJrFX9GSOJiBLyJmJNNixi",
+      "status": "Grup WhatsApp Resmi",
+      "members": [
+        "SHADOWNEX",
+        "hmmodzvip",
+        "reiz_riz",
+        "Zakrenz"
+      ]
+    },
+    {
+      "name": "BELAJAR CODING & Scrape Collection",
+      "title": "FORUM KODING & RISET DATA",
+      "tagline": "Ruang kolaborasi belajar pemrograman dasar, eksplorasi repositori bot, serta otomatisasi pengambilan data web.",
+      "image": "/images/belajar-coding-scrape.webp",
+      "url": "https://chat.whatsapp.com/GXOQ2DK7ZcmENfRx9xnTVC",
+      "status": "Grup Riset & Belajar",
+      "members": [
+        "SHADOWNEX",
+        "reiz_riz",
+        "hmmodzvip",
+        "Tenkz",
+        "Ditzzx",
+        "Zakrenz"
+      ]
+    },
+    {
+      "name": "Silvi MD",
+      "title": "EKOSISTEM BOT WHATSAPP",
+      "tagline": "Pusat pengembangan, uji coba fitur, dan pembaruan berkala bot WhatsApp Silvi MD Multi-Device.",
+      "image": "/images/silvi-community.webp",
+      "url": "https://chat.whatsapp.com/FLxvyV1xnliKurNR41JnTA",
+      "status": "Grup Bot Resmi",
+      "members": [
+        "hmmodzvip",
+        "Tenkz",
+        "Zakrenz"
+      ]
+    },
+    {
+      "name": "Promosi v2",
+      "title": "RUANG PROMOSI DIGITAL",
+      "tagline": "Tempat berbagi perkakas digital terbaru, rintisan situs web prototipe, serta sarana perluasan produk.",
+      "image": "/images/promosi-v2-community.webp",
+      "url": "https://chat.whatsapp.com/Buq5brxzkWOD9sH4LzOaAB",
+      "status": "Forum Komunitas",
+      "members": [
+        "hmmodzvip",
+        "Tenkz",
+        "Zakrenz"
+      ]
+    },
+    {
+      "name": "Bots Lab",
+      "title": "LABORATORIUM BOT & OTOMASI",
+      "tagline": "Eksplorasi pesan interaktif, simulasi bot cerdas, webhook pemicu, dan server transaksional mikro.",
+      "image": "/images/bots-community.webp",
+      "url": "https://chat.whatsapp.com/CKBpfDlQICEL6OoDyiHIj3",
+      "status": "Laboratorium Bot",
+      "members": [
+        "hmmodzvip",
+        "Tenkz",
+        "Thxyz404"
+      ]
+    },
+    {
+      "name": "Promosi & Diskusi",
+      "title": "FORUM PRODUK & TOOLS",
+      "tagline": "Wadah bertukar informasi seputar tools digital, ide rintisan aplikasi, dan sarana diskusi terbuka.",
+      "image": "/images/promosi-community.webp",
+      "url": "https://chat.whatsapp.com/HxMqke18m0OBh8uQ8Hezth",
+      "status": "Forum Komunitas",
+      "members": [
+        "Ramadhan Store",
+        "Tenkz",
+        "reiz_riz"
+      ]
+    }
+  ],
+  "ECOSYSTEM": [
+    {
+      "category": "AI Tools",
+      "items": [
+        {
+          "name": "ChatGPT",
+          "description": "Diskusi konsep, pemecahan masalah, dan meninjau penalaran.",
+          "iconName": "MessageSquareCode"
+        },
+        {
+          "name": "Claude",
+          "description": "Membaca kode, mendiskusikan arsitektur, dan merapikan struktur.",
+          "iconName": "Workflow"
+        },
+        {
+          "name": "Gemini",
+          "description": "Eksplorasi model multimodal dan pemahaman gambar.",
+          "iconName": "Sparkles"
+        },
+        {
+          "name": "DeepSeek",
+          "description": "Eksperimen penalaran logika dan bantuan pemrograman.",
+          "iconName": "Brain"
+        },
+        {
+          "name": "Kimi",
+          "description": "Membaca dokumen panjang dan merangkum informasi.",
+          "iconName": "FileSpreadsheet"
+        },
+        {
+          "name": "Zhipu AI",
+          "description": "Eksplorasi model bahasa dan pemrosesan teks.",
+          "iconName": "Sparkles"
+        },
+        {
+          "name": "Clawd",
+          "description": "Asisten AI Claude dari Anthropic untuk analisis kode mendalam, arsitektur sistem, dan reasoning tingkat lanjut."
+        }
+      ]
+    },
+    {
+      "category": "Builders",
+      "items": [
+        {
+          "name": "Copilot",
+          "description": "Bantuan menulis kode langsung di editor.",
+          "iconName": "Terminal"
+        },
+        {
+          "name": "Codex",
+          "description": "Mengeksplorasi alur kerja coding bersama AI.",
+          "iconName": "Code"
+        },
+        {
+          "name": "Lovable",
+          "description": "Merakit prototipe antarmuka dari ide awal.",
+          "iconName": "Layout"
+        },
+        {
+          "name": "v0",
+          "description": "Eksplorasi desain dan komponen antarmuka.",
+          "iconName": "Layers"
+        },
+        {
+          "name": "Google AI Studio",
+          "description": "Mencoba model serta parameter API Google.",
+          "iconName": "Cpu",
+          "icon": "/images/tools/google-ai-studio.png"
+        },
+        {
+          "name": "Devin",
+          "description": "Eksplorasi alur kerja agen pemrograman.",
+          "iconName": "Binary"
+        },
+        {
+          "name": "Antigravity",
+          "description": "Agen AI otonom dari Google DeepMind untuk kolaborasi rekayasa perangkat lunak dan pemrograman tingkat lanjut."
+        },
+        {
+          "name": "OpenCode",
+          "description": "Agen coding AI open-source berbasis terminal untuk otomatisasi eksekusi kode dan alur kerja."
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "name": "Railway",
+          "description": "Eksperimen deployment aplikasi dan layanan server.",
+          "iconName": "Cloud"
+        },
+        {
+          "name": "Supabase",
+          "description": "Eksplorasi PostgreSQL dan fitur realtime.",
+          "iconName": "Database"
+        },
+        {
+          "name": "Netlify",
+          "description": "Hosting frontend dan distribusi aset statis.",
+          "iconName": "Globe"
+        },
+        {
+          "name": "Vercel",
+          "description": "Deployment website dari repository Git.",
+          "iconName": "Vercel"
+        },
+        {
+          "name": "9router",
+          "description": "Universal LLM router dan gateway API berkecepatan tinggi untuk orkestrasi multi-model AI."
+        }
+      ]
+    },
+    {
+      "category": "Environment",
+      "items": [
+        {
+          "name": "GitHub",
+          "description": "Menyimpan source dan melacak perubahan kode.",
+          "iconName": "Github"
+        },
+        {
+          "name": "Termux",
+          "description": "Terminal Linux sebagai ruang kerja di perangkat Android.",
+          "iconName": "Command"
+        },
+        {
+          "name": "Reqable",
+          "description": "Memeriksa request dan respons layanan API.",
+          "iconName": "Activity"
+        }
+      ]
+    }
+  ],
+  "JOURNEY_STEPS": [
+    {
+      "phase": "Phase 1 — The Spark",
+      "title": "Awal dari Sebuah Perjalanan",
+      "subtitle": "Semua Berawal dari Sebuah Tugas Sekolah",
+      "description": "Saat kelas 10, ada tugas kelompok P5 yang sebenarnya tidak berhubungan langsung dengan web development. Karena sudah tertarik teknologi, aku mencoba pendekatan lain supaya bisa membantu kelompok. Ada seseorang di kelas yang i sukai dan menjadi salah satu pemicu untuk lebih berkontribusi, meski perasaannya cuma dipendam. Setelah tugas selesai, ketertarikan terhadap teknologi tetap berlanjut dengan sendirinya.",
+      "techKeywords": [
+        "First Project",
+        "School Journey",
+        "Curiosity",
+        "New Beginning"
+      ]
+    },
+    {
+      "phase": "Phase 2 — Self Learning",
+      "title": "Membangun Fondasi",
+      "subtitle": "Belajar dengan Cara Sendiri",
+      "description": "Setelah tugas itu selesai, rasa penasaranku tidak ikut berhenti. Sebagian besar perjalanan ini kulalui hanya menggunakan Oppo A3s, perangkat sederhana yang menjadi teman belajar selama bertahun-tahun. Tanpa laptop dan dengan berbagai keterbatasannya, aku mulai memahami HTML, CSS, JavaScript, hingga perlahan membangun fondasi sebagai seorang web developer melalui proses trial & error yang tak pernah berhenti.",
+      "techKeywords": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Self Learning"
+      ],
+      "environment": {
+        "device": "Oppo A3s (Android 8.1 Oreo)",
+        "laptop": "—",
+        "learning": "Self-Taught"
+      }
+    },
+    {
+      "phase": "Phase 3 — AI Collaboration",
+      "title": "Menemukan Cara Belajar yang Paling Sesuai",
+      "subtitle": "Berkembang Bersama AI",
+      "description": "AI membantu i menemukan workflow belajar yang sesuai. Aku mencoba membangun proyek sambil mendiskusikan konsep, arsitektur, dan implementasinya, bukan cuma menghafal sintaks. Hasilnya tetap perlu dibaca, diuji, dan diperbaiki. Web development buat i masih sebuah hobi yang terus berkembang.",
+      "techKeywords": [
+        "AI Collaboration",
+        "Vibe Coding",
+        "Prompt Engineering",
+        "Problem Solving"
+      ]
+    },
+    {
+      "phase": "Phase 4 — Exploration",
+      "title": "Rasa Penasaran yang Tak Pernah Berhenti",
+      "subtitle": "Bereksperimen Tanpa Takut Gagal",
+      "description": "Mulai mencoba framework, deployment, API, server, AI Agent, VPS, dan workflow modern. Belum semuanya dikuasai. Menurut w, bagian menariknya justru mencari tahu kenapa suatu pendekatan bekerja dan kapan sebaiknya dipakai. Beberapa eksperimen gagal, lalu di-debug dan dicoba lagi.",
+      "techKeywords": [
+        "API Integration",
+        "VPS",
+        "AI Agent",
+        "Cloud Deployment"
+      ]
+    },
+    {
+      "phase": "Phase 5 — Building",
+      "title": "Mengubah Ide Menjadi Produk",
+      "subtitle": "Dari Eksperimen Menjadi Karya",
+      "description": "Dari berbagai eksperimen itu, aku mulai membuat website, tools, dan proyek pribadi yang bisa digunakan. Desain, AI, automasi, dan pengalaman pengguna mulai digabungkan. Sebagian berupa proof of concept; sebagian lainnya berkembang lewat beberapa iterasi.",
+      "techKeywords": [
+        "Product Development",
+        "AI Tools",
+        "Automation",
+        "User Experience"
+      ]
+    },
+    {
+      "phase": "Phase 6 — Beyond The Horizon",
+      "title": "Perjalanan Ini Belum Berakhir",
+      "subtitle": "Selalu Ada Hal Baru untuk Dipelajari",
+      "description": "Untuk sekarang, i masih mengeksplorasi AI, automasi, dan web development. Masih banyak fundamental yang perlu dipahami, dan setiap proyek memberi konteks baru. Awalnya memang sebuah tugas sekolah. Sekarang belajar dan bereksperimen sudah menjadi minat sendiri.",
+      "techKeywords": [
+        "AI Engineering",
+        "Digital Ecosystem",
+        "Continuous Learning",
+        "Future Vision"
+      ]
+    }
+  ],
+  "PEOPLE": [
+    {
+      "name": "SHADOWNEX",
+      "handle": "shadownex",
+      "avatar": "Shadow.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Shadownex293",
+          "label": "GitHub"
+        },
+        {
+          "platform": "telegram",
+          "url": "https://t.me/Shadownex2",
+          "label": "Telegram"
+        },
+        {
+          "platform": "whatsapp-channel",
+          "url": "https://whatsapp.com/channel/0029Vb8Lge5FHWq3fTan4V0J",
+          "label": "Channel WA"
+        }
+      ]
+    },
+    {
+      "name": "hmmodzvip",
+      "handle": "hmmodzvip",
+      "avatar": "Hmmodz.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/hmmodzvip",
+          "label": "GitHub"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@hmmodzvip",
+          "label": "TikTok"
+        },
+        {
+          "platform": "email",
+          "url": "mailto:serverhmmodz@gmail.com",
+          "label": "Email"
+        }
+      ]
+    },
+    {
+      "name": "iboyCloud",
+      "handle": "iboycloud",
+      "avatar": "",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/iboycloud",
+          "label": "GitHub"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@xiao_bayu",
+          "label": "TikTok"
+        }
+      ]
+    },
+    {
+      "name": "reiz_riz",
+      "handle": "rixz-dev",
+      "avatar": "Reiz.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/rixz-dev",
+          "label": "GitHub"
+        },
+        {
+          "platform": "whatsapp-channel",
+          "url": "https://whatsapp.com/channel/0029Vb7w7clK5cD9rAxc6r20",
+          "label": "Channel WA"
+        }
+      ]
+    },
+    {
+      "name": "Zakrenz",
+      "handle": "Zakrenzdev",
+      "avatar": "Zakrenz.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Zakrenzdev",
+          "label": "GitHub"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@zakrenzreal",
+          "label": "TikTok"
+        }
+      ]
+    },
+    {
+      "name": "Ditzzx",
+      "handle": "Ditzzx",
+      "avatar": "",
+      "role": "",
+      "socials": [
+        {
+          "platform": "whatsapp-channel",
+          "url": "https://whatsapp.com/channel/0029Vb6GMVNGehERPKx21D20",
+          "label": "Channel WA"
+        }
+      ]
+    },
+    {
+      "name": "Ramadhan Store",
+      "handle": "Ramadhan Store",
+      "avatar": "Ramda.jpg",
+      "role": "",
+      "socials": [
+        {
+          "platform": "whatsapp",
+          "url": "https://wa.me/62895423189495",
+          "label": "WhatsApp"
+        }
+      ]
+    },
+    {
+      "name": "Tenkz",
+      "handle": "Tenkxzz",
+      "avatar": "Tenkz.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Tenkxzz",
+          "label": "GitHub"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://instagram.com/main.pyc",
+          "label": "Instagram"
+        },
+        {
+          "platform": "whatsapp-channel",
+          "url": "https://whatsapp.com/channel/0029VbC13UP1CYoODnULpp3E",
+          "label": "Channel WA"
+        }
+      ]
+    },
+    {
+      "name": "Thxyz404",
+      "handle": "thxyzz404",
+      "avatar": "Thx.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@thxyzz404",
+          "label": "TikTok"
+        },
+        {
+          "platform": "telegram",
+          "url": "https://t.me/Vnz404",
+          "label": "Telegram"
+        },
+        {
+          "platform": "whatsapp-channel",
+          "url": "https://whatsapp.com/channel/0029Vb8CC8WKLaHqU9bbrN2Z",
+          "label": "Channel WA"
+        }
+      ]
+    },
+    {
+      "name": "Sheriff",
+      "handle": "sheriff",
+      "avatar": "",
+      "role": "",
+      "socials": []
+    },
+    {
+      "name": "Rosée",
+      "handle": "Blckrose2",
+      "avatar": "Rosee.jpg",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Blckrose2",
+          "label": "GitHub"
+        },
+        {
+          "platform": "telegram",
+          "url": "https://t.me/Blckrose0",
+          "label": "Telegram"
+        },
+        {
+          "platform": "whatsapp-channel",
+          "url": "https://whatsapp.com/channel/0029VbBt4432f3ENa8ULoM1J",
+          "label": "Channel WA"
+        },
+        {
+          "platform": "web",
+          "url": "https://api.theresav.eu",
+          "label": "Web API"
+        }
+      ]
+    },
+    {
+      "name": "Kayy Tsoukei",
+      "handle": "KayyOnly",
+      "avatar": "kay.jpg",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/KayyOnly",
+          "label": "GitHub"
+        },
+        {
+          "platform": "telegram",
+          "url": "https://t.me/Gbaiks",
+          "label": "Telegram"
+        }
+      ]
+    },
+    {
+      "name": "Ray Mewing",
+      "handle": "raymewing",
+      "avatar": "ray.jpg",
+      "role": "",
+      "socials": [
+        {
+          "platform": "linktree",
+          "url": "https://linktr.ee/raytampann",
+          "label": "Linktree"
+        }
+      ]
+    },
+    {
+      "name": "Thvnotdev119",
+      "handle": "Thvnotdev119",
+      "avatar": "thv.jpg",
+      "role": "",
+      "socials": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@Thvnotdev119",
+          "label": "TikTok"
+        }
+      ]
+    },
+    {
+      "name": "Nanas",
+      "handle": "nanasofc",
+      "avatar": "Nanas.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "whatsapp-channel",
+          "url": "https://whatsapp.com/channel/0029VbCsS2r2phHIV3O0nO1a",
+          "label": "Channel WA"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@nanasofc",
+          "label": "TikTok"
+        }
+      ]
+    },
+    {
+      "name": "Elaina Cloud",
+      "handle": "elainacloud12",
+      "avatar": "ElainaCloud.png",
+      "role": "Cloud & Server Hosting",
+      "socials": [
+        {
+          "platform": "website",
+          "url": "https://elainacloud.my.id",
+          "label": "Website"
+        },
+        {
+          "platform": "whatsapp-channel",
+          "url": "https://whatsapp.com/channel/0029Vb8L5MIAu3aYkgtPCu18",
+          "label": "Channel WA"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@elainacloud12",
+          "label": "TikTok"
+        }
+      ]
+    },
+    {
+      "name": "Korvali",
+      "handle": "korvali",
+      "avatar": "Korvali.png",
+      "role": "Legal Business Terminal Platform",
+      "socials": [
+        {
+          "platform": "website",
+          "url": "https://www.korvali.net",
+          "label": "Website"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@www.korvali.net",
+          "label": "TikTok"
+        }
+      ]
+    },
+    {
+      "name": "Stenly",
+      "handle": "llamalys",
+      "avatar": "Stenly.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "github",
+          "url": "https://github.com/glarceny",
+          "label": "GitHub"
+        },
+        {
+          "platform": "twitter",
+          "url": "https://x.com/llamalys",
+          "label": "X (Twitter)"
+        },
+        {
+          "platform": "reddit",
+          "url": "https://www.reddit.com/u/Sea-Philosopher6142",
+          "label": "Reddit"
+        }
+      ]
+    },
+    {
+      "name": "Hidz Dev",
+      "handle": "hidzdev",
+      "avatar": "Hidz.png",
+      "role": "",
+      "socials": [
+        {
+          "platform": "website",
+          "url": "https://hidz.my.id",
+          "label": "Website"
+        }
+      ]
+    }
+  ],
+  "PROJECTS": [
+    {
+      "id": "meld-music",
+      "name": "Meld Music (Web & Android APK)",
+      "category": "Utilities",
+      "url": "https://meld-web-chi.vercel.app",
+      "description": "Meld Music adalah web music player & pemutar audio Android modern berkinerja tinggi yang dikembangkan di bawah naungan RHMT OFC. Menghadirkan katalog musik global, lirik karaoke tersinkronisasi kata per kata, offline audio caching, Studio Pembuat Video & Kartu Lirik Canvas 60fps dengan ekspor MP4/WebM, audio visualizer dinamis, serta rilis resmi berkas mandiri Android APK (v2.1.0) dengan pemutaran latar belakang penuh.",
+      "problem": "Eksplorasi pembuatan aplikasi yang fungsional dan relevan.",
+      "exploration": "Pengembangan fitur dan alur kerja menggunakan teknologi modern.",
+      "outcome": "Tercatat sebagai bagian dari portofolio karya mandiri.",
+      "ecosystem": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Canvas API",
+        "Web Audio API",
+        "Android APK",
+        "Vercel",
+        "GitHub"
+      ],
+      "summary": "Meld Music adalah web music player & pemutar audio Android modern berkinerja tinggi yang dikembangka",
+      "status": "LIVE_VERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://meld-web-chi.vercel.app/favicon.svg",
+      "banner": "https://meld-web-chi.vercel.app/og-banner.png"
+    },
+    {
+      "id": "repo-flow",
+      "name": "RepoFlow",
+      "category": "Utilities",
+      "url": "https://repoflow.web.id",
+      "description": "RepoFlow adalah web manager GitHub modern untuk upload ZIP, ekstraksi instan di browser, commit atomik, manajemen berkas visual, serta kontrol visibilitas publik/privat sekali klik.",
+      "problem": "Upload manual di web GitHub membatasi jumlah berkas, tidak bisa mengekstrak arsip .zip secara otomatis, dan sering membingungkan jika diakses dari mobile.",
+      "exploration": "Menghubungkan GitHub REST API & Octokit dengan arsitektur Atomic Git Tree, Web Crypto API AES-256 lokal, dan antarmuka responsif ramah mobile.",
+      "outcome": "Aplikasi live aktif digunakan untuk workflow commit repositori cepat langsung dari HP tanpa instalasi Git CLI.",
+      "ecosystem": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "GitHub API",
+        "Octokit",
+        "JSZip",
+        "IndexedDB"
+      ],
+      "summary": "Upload ZIP & kelola repositori GitHub langsung dari browser dengan commit atomik.",
+      "status": "VERIFIED_LIVE",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://repoflow.web.id/icon.png",
+      "banner": "/images/works/repoflow-banner.webp"
+    },
+    {
+      "id": "e-rekap",
+      "name": "E-Rekap Siswa (XII Class)",
+      "category": "Productivity",
+      "url": "https://github.com/rhmt-ofc/xiiclass",
+      "description": "Sistem Informasi Rekap Kehadiran Siswa Bulanan berbasis web modern dengan visualisasi status presensi harian (Hadir, Terlambat, Izin, Sakit, Alpa), rekap persentase otomatis, filter per kelas, quick-mark harian, dan ekspor laporan CSV.",
+      "problem": "Pencatatan presensi siswa di buku absen fisik rawan rusak atau terselip, memakan waktu lama saat menghitung persentase kehadiran bulanan, dan menyulitkan guru dalam rekapitulasi evaluasi kelas.",
+      "exploration": "Membangun dashboard presensi interaktif dengan React 18, Tailwind CSS v4, Lucide Icons, dan manajemen state lokal (localStorage) yang dilengkapi kalkulasi rasio kehadiran real-time dan generator berkas CSV UTF-8.",
+      "outcome": "Aplikasi presensi kelas XII yang responsif, intuitif, dan siap digunakan para wali kelas/guru untuk memantau kedisiplinan siswa serta mengunduh laporan bulanan secara instan.",
+      "ecosystem": [
+        "React",
+        "Tailwind CSS",
+        "Vite",
+        "Lucide React",
+        "JavaScript",
+        "HTML5"
+      ],
+      "summary": "Dashboard rekap presensi siswa bulanan dengan kalkulasi persentase otomatis & ekspor CSV.",
+      "status": "LIVE_VERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "banner": "/images/works/e-rekap-banner.webp"
+    },
+    {
+      "id": "pixcraft",
+      "name": "Pixcraft Studio",
+      "category": "AI Tools",
+      "url": "https://pixcraft-studio.vercel.app/",
+      "description": "Pixcraft Studio adalah creative image workspace modern dengan AI Outpainting (Expand AI), Smart Background Removal, Magic Watermark Eraser, dan multi-frame Composer 2-5 gambar. Dilengkapi failover engine lokal beresolusi tinggi (Sharp).",
+      "problem": "Kebutuhan editing foto dan restorasi berbasis AI sering kali memerlukan langganan mahal atau server berat, dan sering gagal jika API cloud mengalami rate limit.",
+      "exploration": "Membangun arsitektur hibrida: client-side processing instan untuk composer & kompresi WebP/JPEG, dipadu pipeline serverless AI dengan auto-failover ke engine lokal Sharp Lanczos3.",
+      "outcome": "Aplikasi live production di Vercel dengan performa tinggi, zero-downtime failover, dan kontrol interaktif outpainting kanvas penuh.",
+      "ecosystem": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Sharp",
+        "AI Outpainting",
+        "Vercel Serverless"
+      ],
+      "summary": "Workspace pengolah gambar AI lengkap dengan Outpaint, Inpaint, Eraser & Composer multi-frame.",
+      "status": "LIVE_VERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://pixcraft-studio.vercel.app/favicon.svg",
+      "banner": "/images/works/pixcraft-banner.webp"
+    },
+    {
+      "id": "latihan-tka",
+      "name": "Latihan TKA SMA",
+      "category": "Productivity",
+      "url": "https://tka-hmmodz.vercel.app/",
+      "description": "Platform interaktif persiapan Tes Kemampuan Akademik (TKA) SMA dengan simulasi ujian CBT berpengawas anti-curang, latihan drill topik terfokus, formula lab interaktif, serta akses unduh 14 modul materi PDF resmi.",
+      "problem": "Persiapan menghadapi seleksi ujian TKA sering terkendala minimnya akses ke simulasi CBT yang autentik, tata letak mobile yang kaku, dan bank materi yang terpisah-pisah.",
+      "exploration": "Merancang antarmuka Cyber-Brutalist modern berstandar aksesibilitas tinggi, deteksi tab-switch anti-curang dengan audio warning, formula lab interaktif, dan optimasi performa ultra-cepat tanpa dependensi berat.",
+      "outcome": "Platform aktif live production di Vercel, responsif penuh di berbagai ukuran layar mobile dan desktop, serta menyajikan bank soal dan simulasi CBT siap pakai.",
+      "ecosystem": [
+        "JavaScript",
+        "HTML5",
+        "CSS3 Cyber-Brutalist",
+        "Web Audio API",
+        "LocalStorage",
+        "Vercel"
+      ],
+      "summary": "Platform persiapan TKA SMA dengan simulasi CBT anti-curang, formula lab, dan 14 modul PDF.",
+      "status": "LIVE_VERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://tka-hmmodz.vercel.app/favicon.ico",
+      "banner": "/images/works/tka-banner.webp"
+    },
+    {
+      "id": "finora-journey",
+      "name": "Finora Journey",
+      "category": "Productivity",
+      "url": "https://finorajourney.my.id/",
+      "description": "Ruang pengelolaan keuangan pribadi dan bisnis dengan transaksi, kategori, utang, target, limit pengeluaran, laporan, dan simulasi skenario. Dilengkapi penyimpanan lokal dan ruang agent untuk eksplorasi rencana keuangan.",
+      "summary": "Catatan keuangan pribadi dan bisnis, target, serta simulasi skenario.",
+      "problem": "",
+      "exploration": "",
+      "outcome": "Deskripsi ditulis dari halaman dan bundle publik yang diakses 10 Oktober 2026; alur backend tidak diuji.",
+      "ecosystem": [
+        "Next.js",
+        "React",
+        "Dexie",
+        "IndexedDB"
+      ],
+      "status": "ONLINE_UNVERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://finorajourney.my.id/art/brand-symbol.webp",
+      "banner": "/images/works/finora-banner.webp"
+    },
+    {
+      "id": "veritas",
+      "name": "Veritas (Artikel OCR)",
+      "category": "AI Tools",
+      "url": "https://artikel-ocr.vercel.app/",
+      "description": "Antarmuka analisis artikel ilmiah, PDF, dan URL dengan ringkasan, ekstraksi metodologi, deteksi bias, serta ruang tanya jawab berbasis dokumen. Situs menampilkan integrasi OCR iLovePDF.",
+      "problem": "Membaca dokumen ilmiah panjang atau artikel web bertele-tele sangat memakan waktu, terutama ketika menyalin teks manual dari PDF pindaian.",
+      "exploration": "Integrasi pipeline OCR andal dipadukan dengan kecerdasan buatan perangkum teks untuk analisis dokumen secepat kilat.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "React",
+        "OCR",
+        "iLovePDF API"
+      ],
+      "summary": "Analisis PDF dan artikel URL dengan ringkasan, metodologi, dan konteks dokumen.",
+      "status": "ONLINE_UNVERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://artikel-ocr.vercel.app/favicon.jpg",
+      "banner": "/images/works/veritas-banner.webp"
+    },
+    {
+      "id": "tierlist-maker",
+      "name": "Tierlist Maker",
+      "category": "Utilities",
+      "url": "https://tierlist-maker-gamma.vercel.app/",
+      "description": "Editor tier list berbasis gambar: upload gambar, atur baris dan peringkat lewat drag atau sentuhan, ubah tema canvas, lalu download hasilnya.",
+      "problem": "Pembuatan bagan peringkat (tier list) seringkali lambat di mobile dan memerlukan proses crop gambar manual yang tidak ramah pengguna.",
+      "exploration": "Optimalisasi penanganan drag-and-drop murni berpadu rendering grid dinamis berbasis HTML Canvas untuk ekspor cepat.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "JavaScript",
+        "Tailwind CSS",
+        "html2canvas"
+      ],
+      "summary": "Susun gambar ke tier list, atur peringkat, lalu ekspor hasil visual.",
+      "status": "ONLINE_UNVERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "",
+      "banner": "/images/works/tierlist-banner.webp"
+    },
+    {
+      "id": "anime-quote",
+      "name": "Anime Quote",
+      "category": "Utilities",
+      "url": "https://anime-quote-six.vercel.app/",
+      "description": "Editor kartu kutipan anime dengan pilihan karakter, teks, dan tampilan, serta unduhan hasil visual ke PNG.",
+      "problem": "Kutipan anime inspiratif tersebar secara acak di internet tanpa format visual yang layak dibagikan ke media sosial.",
+      "exploration": "Eksperimen integrasi API katalog kutipan anime dipadu filter sentimen emosi dan rendering kartu visual menggunakan kanvas modern.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "React",
+        "CSS",
+        "PNG Export"
+      ],
+      "summary": "Merangkai kutipan dan karakter anime menjadi kartu gambar.",
+      "status": "ONLINE_UNVERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://anime-quote-six.vercel.app/images.jpeg",
+      "banner": "/images/works/animequote-banner.webp"
+    },
+    {
+      "id": "analisis-tanaman",
+      "name": "Analisis Tanaman",
+      "category": "AI Tools",
+      "url": "https://analyze-tanaman.vercel.app/welcome",
+      "description": "Flora.AI menampilkan alur identifikasi penyakit daun melalui Gemini AI, dukungan beberapa tanaman, ekspor laporan PDF, dan riwayat diagnosis. Halaman saat diperiksa juga menampilkan pemberitahuan pemeliharaan.",
+      "problem": "Mendiagnosis hama tanaman atau penyakit tanaman membutuhkan waktu lama dan ahli agronomi, menyebabkan keterlambatan penanganan di lahan.",
+      "exploration": "Mengintegrasikan penangkapan kamera ponsel secara langsung ke model multi-modal vision jarak jauh untuk analisis visual instan di lapangan.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "JavaScript",
+        "Tailwind CSS",
+        "Gemini AI",
+        "Vercel API"
+      ],
+      "summary": "Antarmuka analisis penyakit daun, laporan PDF, dan riwayat diagnosis.",
+      "status": "ONLINE_UNVERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "",
+      "banner": "/images/works/tanaman-banner.webp"
+    },
+    {
+      "id": "hd-upscale",
+      "name": "HD Upscale",
+      "category": "AI Tools",
+      "url": "https://hd-upscale-nine.vercel.app/",
+      "description": "Spark Upscaler menyediakan upload JPG, PNG, atau WebP hingga 10 MB, pilihan resolusi output 4K/6K/8K, opsi face enhance, perbandingan hasil, dan download gambar.",
+      "problem": "Eksplorasi pembuatan aplikasi yang fungsional dan relevan.",
+      "exploration": "Pengembangan fitur dan alur kerja menggunakan teknologi modern.",
+      "outcome": "Tercatat sebagai bagian dari portofolio karya mandiri.",
+      "ecosystem": [
+        "JavaScript",
+        "Tailwind CSS",
+        "REST API"
+      ],
+      "summary": "Spark Upscaler menyediakan upload JPG, PNG, atau WebP hingga 10 MB, pilihan resolusi output 4K/6K/8K",
+      "status": "ARCHIVED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://raw.githubusercontent.com/rhteaster-ui/Pp-dev/refs/heads/main/pp-dev.png",
+      "banner": ""
+    },
+    {
+      "id": "fake-loby-ml",
+      "name": "Fake Loby ML",
+      "category": "Utilities",
+      "url": "https://fake-loby-ml-nine.vercel.app/",
+      "description": "Generator kartu lobi Mobile Legends fiktif dengan input nama player, pilihan rank dan border, preview canvas, serta unduhan gambar.",
+      "problem": "Membuat visualisasi kartu profil game secara kustom dengan lencana tier dinamis membutuhkan keterampilan desain grafis yang rumit.",
+      "exploration": "Penerapan rendering canvas 2D untuk mengombinasikan berkas grafis skin, lencana, teks dinamis, dan parameter secara real-time.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "JavaScript",
+        "HTML Canvas",
+        "Tailwind CSS"
+      ],
+      "summary": "Buat kartu lobi ML fiktif dengan nama, rank, dan border pilihan.",
+      "status": "ONLINE_UNVERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://cdn.oneesports.id/wp-content/uploads/sites/2/2022/07/mlbb.png",
+      "banner": ""
+    },
+    {
+      "id": "tugasku-pro",
+      "name": "TugasKu Pro",
+      "category": "Productivity",
+      "url": "https://tugas-ku4.vercel.app/",
+      "description": "Eksperimen workspace untuk mengatur tugas, papan proyek, dan alur kerja personal.",
+      "problem": "Kebanyakan pengatur tugas terlalu kaku atau minim umpan balik visual, membuat pelacakan efisiensi tim terasa membosankan dan lambat.",
+      "exploration": "Riset interaksi drag-and-drop state boards, workspace dinamis, sistem sub-checklist bersarang, dan indikator produktivitas real-time.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "Zustand",
+        "Framer Motion"
+      ],
+      "summary": "Eksperimen workspace untuk mengatur tugas, papan proyek, dan alur kerja personal.",
+      "status": "ARCHIVED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "tugasku-lite",
+      "name": "TugasKu Lite",
+      "category": "Productivity",
+      "url": "https://tugasku3-lite.netlify.app/",
+      "description": "Pengelola tugas sekolah dengan deadline, prioritas, filter status, jadwal pelajaran mingguan, catatan, dan pilihan tema. Data tersimpan di browser melalui localStorage.",
+      "problem": "Aplikasi pelacak tugas sering kali lamban dan memakan memori berlebih saat dibuka pada jaringan lambat atau terminal smartphone.",
+      "exploration": "Optimasi berat runtime browser sekecil mungkin dan penyimpanan tumpukan status lokal yang tangguh terhadap fluktuasi sinyal internet.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "JavaScript",
+        "localStorage",
+        "Chart.js"
+      ],
+      "summary": "Tugas sekolah, jadwal pelajaran, dan catatan dengan penyimpanan lokal.",
+      "status": "ONLINE_UNVERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://tugasku3-lite.netlify.app/my-icon.png",
+      "banner": ""
+    },
+    {
+      "id": "screenshot-web",
+      "name": "Screenshot Web",
+      "category": "Utilities",
+      "url": "https://screenshot-web-omega.vercel.app/",
+      "description": "Tool capture website dari URL dengan preset viewport mobile hingga PC 4K, ukuran custom, render scale 1x–3x, pilihan full page, preview, dan download gambar.",
+      "problem": "Eksplorasi pembuatan aplikasi yang fungsional dan relevan.",
+      "exploration": "Pengembangan fitur dan alur kerja menggunakan teknologi modern.",
+      "outcome": "Tercatat sebagai bagian dari portofolio karya mandiri.",
+      "ecosystem": [
+        "JavaScript",
+        "CSS",
+        "REST API"
+      ],
+      "summary": "Tool capture website dari URL dengan preset viewport mobile hingga PC 4K, ukuran custom, render scal",
+      "status": "ARCHIVED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "cek-kartu",
+      "name": "Cek Kartu",
+      "category": "Utilities",
+      "url": "https://cek-provider-six.vercel.app/",
+      "description": "DOMPUL CEK adalah antarmuka pengecekan kartu XL dan AXIS. Nomor diproses lewat API untuk menampilkan status kartu, pulsa, masa aktif, masa tenggang, dan paket yang sedang aktif.",
+      "problem": "Eksplorasi pembuatan aplikasi yang fungsional dan relevan.",
+      "exploration": "Pengembangan fitur dan alur kerja menggunakan teknologi modern.",
+      "outcome": "Tercatat sebagai bagian dari portofolio karya mandiri.",
+      "ecosystem": [
+        "JavaScript",
+        "REST API"
+      ],
+      "summary": "DOMPUL CEK adalah antarmuka pengecekan kartu XL dan AXIS. Nomor diproses lewat API untuk menampilkan",
+      "status": "ARCHIVED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "indosawit-news",
+      "name": "Indosawit.News v2",
+      "category": "Productivity",
+      "url": "https://nexssuspage.vercel.app",
+      "description": "Halaman penghubung IndoSawit.news dan Sanexus.ai: portal informasi berita nasional/global serta jalur ke layanan deep search AI untuk riset pasar dan konteks berita.",
+      "problem": "Petani kelapa sawit mandiri kesulitan mendapatkan transparansi riwayat pasar harga harian dan info pencegahan penyakit tanaman perkebunan.",
+      "exploration": "Agregasi data harian harga minyak sawit mentah (CPO) nasional dalam kemasan grafik kontras tinggi yang mudah dibaca di luar ruangan.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "JavaScript",
+        "Tailwind CSS"
+      ],
+      "summary": "Portal penghubung berita IndoSawit.news dan riset Sanexus.ai.",
+      "status": "ONLINE_UNVERIFIED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://j.top4top.io/p_37192jn0n0.png",
+      "banner": ""
+    },
+    {
+      "id": "image-to-prompt",
+      "name": "Image To Prompt",
+      "category": "AI Tools",
+      "url": "https://image-to-promt-livid.vercel.app/",
+      "description": "Eksplorasi model vision untuk menerjemahkan gambar menjadi deskripsi atau prompt.",
+      "problem": "Melihat visualisasi yang menawan tetapi kesulitan menemukannya dalam struktur teks deskripsi presisi saat membuat instruksi di Midjourney atau Stable Diffusion.",
+      "exploration": "Pemurnian pipeline sintaks deskripsi warna, gaya arsitektur, pencahayaan, dan atmosfir estetis gambar menjadi format instruksi deklaratif.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "Gemini 2.5 Vision",
+        "React",
+        "Tailwind CSS",
+        "Node.js"
+      ],
+      "summary": "Eksplorasi model vision untuk menerjemahkan gambar menjadi deskripsi atau prompt.",
+      "status": "ARCHIVED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "quickfake",
+      "name": "QuickFake",
+      "category": "Archive Experiments",
+      "url": "",
+      "description": "Eksperimen data REST API tiruan untuk membantu pengembangan prototipe frontend.",
+      "problem": "Menunggu infrastruktur backend selesai dideploy menghambat kecepatan pengembangan antarmuka pengembang.",
+      "exploration": "Pemetaan data skema ke memori lokal untuk menyimulasikan transaksi fiktif dengan kecepatan latensi yang dapat dikontrol.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "Faker.js",
+        "ZustandKey",
+        "TypeScript"
+      ],
+      "summary": "Eksperimen data REST API tiruan untuk membantu pengembangan prototipe frontend.",
+      "status": "ARCHIVED",
+      "type": "experiment",
+      "visualType": "illustrative",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "soundify",
+      "name": "Soundify",
+      "category": "Archive Experiments",
+      "url": "",
+      "description": "Eksplorasi Web Audio API, osilator, dan visualisasi suara langsung di browser.",
+      "problem": "Perangkat lunak pembuat audio terlampau rumit dan mengintimidasi bagi pengguna awam yang ingin mempelajari akustik digital.",
+      "exploration": "Memanfaatkan antarmuka Web Audio API osilator kustom berpadu dengan lukisan partikel canvas bergerak.",
+      "outcome": "Tercatat sebagai bagian dari arsip eksplorasi pribadi. Ketersediaan demo dan hasil eksperimen saat ini belum dikonfirmasi.",
+      "ecosystem": [
+        "Web Audio API",
+        "HTML5 Canvas",
+        "Tailwind CSS"
+      ],
+      "summary": "Eksplorasi Web Audio API, osilator, dan visualisasi suara langsung di browser.",
+      "status": "ARCHIVED",
+      "type": "experiment",
+      "visualType": "illustrative",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "am-proaktif",
+      "name": "Alight Motion Pro — RHMT",
+      "category": "Utilities",
+      "url": "https://am-proaktif.vercel.app/",
+      "description": "Antarmuka dispatcher Alight Motion dengan alur input email akun dan verifikasi magic link untuk akses Pro. Respons JSON dan log aktivitas ditampilkan sebagai bagian dari proses aktivasi.",
+      "summary": "Antarmuka dispatcher Alight Motion dengan alur input email akun dan verifikasi magic link untuk akse",
+      "problem": "Eksplorasi pembuatan aplikasi yang fungsional dan relevan.",
+      "exploration": "Pengembangan fitur dan alur kerja menggunakan teknologi modern.",
+      "outcome": "Tercatat sebagai bagian dari portofolio karya mandiri.",
+      "ecosystem": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "REST API"
+      ],
+      "status": "ARCHIVED",
+      "type": "work",
+      "visualType": "illustrative",
+      "icon": "https://am-proaktif.vercel.app/favicon.jpeg",
+      "banner": ""
+    }
+  ],
+  "RATING_REPLIES": {
+    "baf0e94c-a2c1-4e51-8e57-464493eb4a4d": {
+      "author": "R_HMT",
+      "reply": "🗿👍",
+      "date": "2026-10-30"
+    },
+    "444ff3ac-9a10-4a92-af22-6bb89722e6cf": {
+      "author": "R_HMT",
+      "reply": "Hhh thanks",
+      "date": "2026-10-30"
+    },
+    "730f494d-a003-47c2-9314-1a015550a601": {
+      "author": "R_HMT",
+      "reply": "Thanks",
+      "date": "2026-10-30"
+    },
+    "376cc849-38c2-40f5-9928-bb09d1da09af": {
+      "author": "R_HMT",
+      "reply": "Masi bnyak2 belajar gw mah🗿",
+      "date": "2026-10-30"
+    },
+    "9a565497-1ce6-465b-a418-4ba1afd1fdc6": {
+      "author": "R_HMT",
+      "reply": "Ih wibu🤢 MKS btw🗿👍",
+      "date": "2026-10-30"
+    },
+    "863e9242-62c5-4725-8e9a-fd24c145cf70": {
+      "author": "R_HMT",
+      "reply": "Mantap... teruskan👍",
+      "date": "2026-10-30"
+    },
+    "acc07221-cec0-4709-b5be-d7f85842e177": {
+      "author": "R_HMT",
+      "reply": "Bisa aja sepuh🗿",
+      "date": "2026-10-30"
+    },
+    "91ed18b9-2c72-440d-920e-00aa86f0f846": {
+      "author": "R_HMT",
+      "reply": "Thanks👍👍",
+      "date": "2026-10-30"
+    },
+    "6b1d0ca8-54c7-4344-97b0-d63be0c16067": {
+      "author": "R_HMT",
+      "reply": "Gw ga bego bg🗿",
+      "date": "2026-10-30"
+    },
+    "39083082-1b50-40ba-9ead-4421d2ccd33e": {
+      "author": "R_HMT",
+      "reply": "Thanks",
+      "date": "2026-10-30"
+    },
+    "aa88e8e8-993e-4d2c-b582-3f64a5c9be2a": {
+      "author": "R_HMT",
+      "reply": "Mkasi... Nickname nya btw🗿🗿",
+      "date": "2026-10-30"
+    },
+    "84999dea-104d-4d85-9f63-6e5364aa8716": {
+      "author": "R_HMT",
+      "reply": "Tinggal pecut ey ay🗿",
+      "date": "2026-10-30"
+    },
+    "cee6a086-4c18-472b-ac2f-9cff55a47b55": {
+      "author": "R_HMT",
+      "reply": "🗿🗿",
+      "date": "2026-11-21"
+    },
+    "d9ce0fea-239b-468a-9a49-d11cd5486166": {
+      "author": "R_HMT",
+      "reply": "Thanks 👋",
+      "date": "2026-11-21"
+    },
+    "b3873681-2d00-41fc-803b-9bb8345a39f6": {
+      "author": "R_HMT",
+      "reply": "Gajelas -_-",
+      "date": "2026-11-21"
+    },
+    "c066e974-6270-4893-bcf5-a749f8ab545c": {
+      "author": "R_HMT",
+      "reply": "Thanks yaa",
+      "date": "2026-11-21"
+    },
+    "b2fdeb21-af24-44c8-aff7-dd5c7e010e5e": {
+      "author": "R_HMT",
+      "reply": "Belajar coding🗿",
+      "date": "2026-11-21"
+    },
+    "5acc8857-8442-40bb-b270-2593159ce2b3": {
+      "author": "R_HMT",
+      "reply": "Bagus2 teruskan👍",
+      "date": "2026-11-21"
+    }
+  }
+}
